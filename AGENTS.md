@@ -59,9 +59,9 @@ npx vsce package
 # List files that will be included in the package
 npx vsce ls
 
-# Publish to the VS Code Marketplace (requires publisher credentials)
-npx vsce publish
 ```
+
+**To publish:** Only John publishes: run the [Publish workflow](https://github.com/johnpapa/vscode-winteriscoming/actions/workflows/publish.yml) on `main`, then approve it. It uses Marketplace trusted publishing, so there is no token.
 
 **To test locally:** Press `F5` in VS Code to open an Extension Development Host, then select the theme from File > Preferences > Color Theme.
 
@@ -102,5 +102,5 @@ This project does not have a docs site — documentation is in `README.md`. The 
 
 - **Forgetting the no-italics variant** — every color change to a base theme must also be applied to its no-italics counterpart. These files are not auto-generated.
 - **Mismatched `package.json` paths** — if you rename a theme file, you must update the `path` in `contributes.themes` or the theme won't load.
-- **Version bump** — `package.json` `version` must be bumped before publishing; `vsce publish` will fail if the version already exists on the Marketplace.
+- **Version bump** — `package.json` `version` must be bumped before publishing; the Publish workflow will fail if the version already exists on the Marketplace.
 - **Screenshots** — update the `images/` directory when theme colors change significantly, so the README accurately represents the current look.
