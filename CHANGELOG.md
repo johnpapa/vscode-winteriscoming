@@ -2,6 +2,10 @@
 
 ## Unreleased
 
+<a name="1.5.1"></a>
+
+## 1.5.1 (2026-12-28)
+
 - Made the selected editor tab easier to spot in all four dark theme variants, including in VS Code's new tab layout. Fixes [#99](https://github.com/johnpapa/vscode-winteriscoming/issues/99)
 
 <a name="1.5.0"></a>
