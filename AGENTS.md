@@ -61,7 +61,7 @@ npx vsce ls
 
 ```
 
-**To publish:** Only John publishes: run the [Publish workflow](https://github.com/johnpapa/vscode-winteriscoming/actions/workflows/publish.yml) on `main`, then approve it. It uses Marketplace trusted publishing, so there is no token.
+**To publish:** Only John publishes: run the [Publish workflow](https://github.com/johnpapa/vscode-winteriscoming/actions/workflows/publish.yml) on `main`, then approve it. It uses Marketplace trusted publishing, so there is no token. Once the Marketplace accepts the version, the workflow adds the tag and the GitHub release, with notes from `CHANGELOG.md`, so don't create them by hand.
 
 **To test locally:** Press `F5` in VS Code to open an Extension Development Host, then select the theme from File > Preferences > Color Theme.
 
