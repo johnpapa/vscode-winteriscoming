@@ -2,6 +2,8 @@
 
 ## Unreleased
 
+- Made the download much smaller, from 1.39 MB to 47 KB, by leaving out the README pictures and repository files. The README still shows its pictures. Fixes [#113](https://github.com/johnpapa/vscode-winteriscoming/issues/113)
+
 <a name="1.5.1"></a>
 
 ## 1.5.1 (2026-12-28)

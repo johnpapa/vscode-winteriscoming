@@ -1,5 +1,17 @@
 .vscode/**
 .vscode-test/**
+.github/**
 .gitignore
-vsc-extension-quickstart.md
+.mcp.json
 .custom-vscodestyles.css
+AGENTS.md
+CONTRIBUTING.md
+ISSUE_TEMPLATE.md
+PULL_REQUEST_TEMPLATE.md
+package-lock.json
+code_of_conduct/**
+vsc-extension-quickstart.md
+
+# The packaged README loads its pictures from GitHub, so only the icon needs to ship.
+images/**
+!images/winteriscoming-icon.png
