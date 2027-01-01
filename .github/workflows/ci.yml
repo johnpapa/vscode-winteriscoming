@@ -8,7 +8,7 @@ on:
       - 'LICENSE.md'
       - '.gitignore'
   push:
-    branches: [master]
+    branches: [main]
     paths-ignore:
       - '**.md'
       - 'images/**'
